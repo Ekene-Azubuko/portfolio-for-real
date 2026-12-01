@@ -1,5 +1,54 @@
 const Projects = [
   {
+    name: "Margin",
+    description: "A note-taking and study workspace built with React, TypeScript, Tiptap, and Cloudflare Workers. Turns selected passages into source-linked flashcards, with AI-assisted study notes, PDF citations, customizable practice decks, dictation, and read-aloud support. Features nested outlines, side-by-side notes, private attachments and recordings, and per-note sharing with Viewer or Editor access through DeepSpace.",
+    liveUrl: "https://margin.app.space",
+    githubUrl: "https://github.com/Ekene-Azubuko/margin",
+    technologies: ["react", "typescript", "cloudflare", "openai", "tailwind"]
+  },
+  {
+    name: "YOICE",
+    description: "A personalized speech recognition application with a React dashboard and FastAPI backend, built around a shared base model and per-user adapter artifacts. Users upload prompted audio, track accepted recordings, and run batch transcription, while a Redis-backed worker handles adapter-training jobs. PostgreSQL stores user and workflow data, with NeMo ASR integration and Docker packaging for the full stack.",
+    liveUrl: null,
+    githubUrl: "https://github.com/Ekene-Azubuko/mini-capstone",
+    technologies: ["react", "python", "fastapi", "postgresql", "redis", "docker"]
+  },
+  {
+    name: "Room Find (In Progress)",
+    description: "A roommate discovery application in development with React, TypeScript, Flask, and PostgreSQL. Users create profiles, save housing preferences such as location, budget, and lease requirements, and compare lifestyle answers and roommate expectations. Includes profile browsing and filtering, account authentication, versioned database migrations, and a Docker Compose setup for local development.",
+    liveUrl: null,
+    githubUrl: "https://github.com/Ekene-Azubuko/room-find",
+    technologies: ["react", "typescript", "flask", "postgresql", "docker"]
+  },
+  {
+    name: "Hacker News Insight Pipeline",
+    description: "A Python command-line pipeline that generates ranked Markdown reports from a curated Hacker News archive using OpenAI. Supports topic selection, date ranges, and configurable story limits, producing up to ten insights with links to supporting stories and comments. Reads a local Parquet dataset and downloads the default archive automatically on first use.",
+    liveUrl: null,
+    githubUrl: "https://github.com/Ekene-Azubuko/insight-pipeline",
+    technologies: ["python", "openai"]
+  },
+  {
+    name: "Kontrol",
+    description: "An AI dispatcher co-pilot simulation built with Next.js, FastAPI, and PostgreSQL/PostGIS. Transcribes recorded calls or optional live inbound calls, identifies incident locations, and coordinates a four-agent workflow to propose response plans. Dispatchers review and approve plans before incident, vehicle, and hospital markers appear on an interactive map; the app does not send real dispatch messages.",
+    liveUrl: null,
+    githubUrl: "https://github.com/Ekene-Azubuko/kontrol",
+    technologies: ["nextjs", "fastapi", "postgresql", "openai", "docker"]
+  },
+  {
+    name: "Gatebreaking",
+    description: "An AI shopping assistant that turns outfit photos into shoppable product matches through ASI:One. A multi-agent Python pipeline coordinates clothing recognition, Google Shopping searches through SerpAPI, and ranked recommendations, returning product links based on the garments identified in an uploaded image.",
+    liveUrl: null,
+    githubUrl: "https://github.com/Ekene-Azubuko/gatebreaking",
+    technologies: ["python", "anthropic"]
+  },
+  {
+    name: "Connect Four",
+    description: "A Python Connect Four game with terminal and Pygame interfaces, featuring a minimax opponent with alpha-beta pruning and adjustable search depth. Includes experiments measuring win rates, search nodes, and move times across difficulty levels, plus a Q-learning agent trained against random and greedy opponents for comparison with minimax.",
+    liveUrl: null,
+    githubUrl: "https://github.com/Ekene-Azubuko/connect-four",
+    technologies: ["python", "pygame"]
+  },
+  {
   name: "Weather App",
   description: "A production-ready weather application built with React, TypeScript, and Tailwind CSS, featuring dynamic condition-aware backgrounds and animations that adapt to real-time weather data. Integrates WeatherAPI's RESTful endpoints to display current conditions, hourly forecasts, and 7-day trends, while leveraging local storage to cache favorite and recent cities — cutting redundant API calls by ~70%.",
   liveUrl: "https://weather-app-five-flax-f91t56nqty.vercel.app/",
@@ -30,7 +79,7 @@ const Projects = [
 {
   name: "VidIntel",
   description: "An AI-powered video intelligence tool built on Cloudflare's developer platform, allowing users to ask natural language questions about any YouTube video and get grounded, context-aware answers. Fetches and splits transcripts into overlapping chunks, embeds them via Cloudflare Workers AI, and stores vectors in Cloudflare Vectorize for semantic retrieval. A Cloudflare Workers backend orchestrates Workers AI for embeddings and Llama 3.3 70B inference, with KV caching keeping responses snappy across repeated queries.",
-  liveUrl: "https://solitary-bush-9035.azubuko.workers.dev/",
+  liveUrl: null,
   githubUrl: "https://github.com/Ekene-Azubuko/cf_ai_vidintel",
   technologies: ["typescript", "cloudflare", "llama"]
 },
